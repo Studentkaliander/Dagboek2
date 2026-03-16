@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inloggen - Mijn Dagboek</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+    <div class="main-content">
+        <div class="login-container">
+        <header>
+            <h1>Inloggen</h1>
+            <p>Vul je gebruikersnaam en wachtwoord in om je dagboek te bekijken.</p>
+        </header>
+
+        <section class="auth-form">
+            <div class="auth-toggle">
+                <button id="loginModeBtn" class="active">Inloggen</button>
+                <button id="registerModeBtn">Registreren</button>
+            </div>
+
+            <form id="authForm">
+                <label for="username">Gebruikersnaam:</label>
+                <input type="text" id="username" required autocomplete="username">
+
+                <label for="password">Wachtwoord:</label>
+                <input type="password" id="password" required autocomplete="current-password">
+
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn">Inloggen</button>
+                </div>
+
+                <p id="errorMessage" class="error hidden"></p>
+            </form>
+        </section>
+
+        <footer>
+            <p>Je gegevens blijven lokaal opgeslagen in je browser.</p>
+        </footer>
+    </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

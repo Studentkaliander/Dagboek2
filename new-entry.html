@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nieuwe Entry - Mijn Dagboek</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Mijn Dagboek</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="new-entry.html" class="active">Nieuwe Entry</a>
+            <a href="entries.html">Mijn Entries</a>
+        </nav>
+    </div>
+    <div class="main-content">
+        <header>
+            <h1>Nieuwe Entry</h1>
+        </header>
+        <section class="entry-form">
+            <form id="entryForm">
+                <label for="date">Datum:</label>
+                <input type="date" id="date" required>
+
+                <label for="emotion">Hoe voel je je?</label>
+                <div class="emotion-selector">
+                    <input type="radio" id="sad" name="emotion" value="😢" required>
+                    <label for="sad">😢 Verdrietig</label>
+
+                    <input type="radio" id="neutral" name="emotion" value="😐" required>
+                    <label for="neutral">😐 Neutraal</label>
+
+                    <input type="radio" id="happy" name="emotion" value="🙂" required>
+                    <label for="happy">🙂 Blij</label>
+
+                    <input type="radio" id="very-happy" name="emotion" value="😄" required>
+                    <label for="very-happy">😄 Zeer blij</label>
+                </div>
+
+                <label for="text">Schrijf je gedachten:</label>
+                <textarea id="text" rows="10" placeholder="Wat is er vandaag gebeurd?" required></textarea>
+
+                <button type="submit">Opslaan</button>
+            </form>
+        </section>
+        <div id="motivation" class="motivation hidden">
+            <p id="motivationText"></p>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+    <script src="new-entry.js"></script>
+</body>
+</html>
